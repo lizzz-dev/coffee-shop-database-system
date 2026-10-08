@@ -1,0 +1,10 @@
+# Database backup / datafiles
+*.dbf
+*.dmp
+*.log
+*.bak
+
+# OS / Editor files
+.vscode/
+.vs/
+Thumbs.db
